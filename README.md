@@ -5,7 +5,7 @@
 Land-use classification on all 13 Sentinel-2 bands (EuroSAT) with a band-ablation study, and building change detection on LEVIR-CD with a Siamese U-Net compared against classical Change Vector Analysis.
 
 [![CI](https://github.com/haroonkhan02/satellite-landuse-multispectral/actions/workflows/ci.yml/badge.svg)](https://github.com/haroonkhan02/satellite-landuse-multispectral/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-blue)
+![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue)
 ![PyTorch](https://img.shields.io/badge/PyTorch-ResNet%20%7C%20Siamese%20U--Net-ee4c2c)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 [![Live demo](https://img.shields.io/badge/demo-in--browser-yellow)](https://huggingface.co/spaces/haroonx02/satellite-landuse-browser)

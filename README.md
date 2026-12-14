@@ -133,13 +133,11 @@ satellite-landuse-multispectral/
 │   ├── download.py       # EuroSAT (Zenodo) and LEVIR-CD (Hugging Face)
 │   ├── eurosat.py        # memmap cache, split, band stats, batches
 │   ├── models.py         # ResNet with a C-channel pretrained stem
-│   ├── train_cls.py      # classifier training
-│   ├── ablation.py       # band ablation and random-forest baseline
+│   ├── train_cls.py  ablation.py   # training; band ablation, random-forest baseline
 │   ├── evaluate_cls.py   # per-class F1, occlusion, signatures, gallery
 │   ├── levircd.py        # tiles, paired augmentation with date swap
 │   ├── change.py         # Siamese U-Net, metrics, CVA baseline
-│   ├── train_cd.py       # change-detection training
-│   ├── evaluate_cd.py    # test metrics, gallery, stitched scenes
+│   ├── train_cd.py  evaluate_cd.py # change training; test metrics, stitched scenes
 │   ├── demo.py           # Gradio app
 │   ├── export.py         # ONNX / FP16 / INT8 / CoreML export and runners
 │   ├── export_models.py  # re-score every exported file; benchmark.py: latency
